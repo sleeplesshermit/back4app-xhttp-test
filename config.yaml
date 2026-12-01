@@ -1,0 +1,16 @@
+log-level: info
+listeners:
+  - name: vless-xhttp-in
+    type: vless
+    port: 18080
+    listen: 127.0.0.1
+    users:
+      - username: jerry
+        uuid: 4d8b5ed8-1295-49dc-9c19-f19eb1438267
+    xhttp-config:
+      path: "/xh9q4"
+      mode: packet-up
+proxies: []
+proxy-groups: []
+rules:
+  - MATCH,DIRECT

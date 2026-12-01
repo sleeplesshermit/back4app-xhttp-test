@@ -1,0 +1,8 @@
+{
+  "name": "xhttp-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTTP service with streaming front",
+  "main": "front.js",
+  "scripts": { "start": "sh start.sh" }
+}
